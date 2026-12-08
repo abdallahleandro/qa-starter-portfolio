@@ -1,0 +1,28 @@
+{
+  "name": "qa-starter-portfolio",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abdallahleandro/qa-starter-portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/abdallahleandro/qa-starter-portfolio/issues"
+  },
+  "homepage": "https://github.com/abdallahleandro/qa-starter-portfolio#readme",
+  "devDependencies": {
+    "codeceptjs": "^4.2.9",
+    "playwright": "^1.65.2"
+  }
+}
