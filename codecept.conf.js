@@ -15,13 +15,20 @@ export default {
   include: {
     I: "./steps_file.js",
   },
+  noGlobals: true,
   mocha: {},
   bootstrap: null,
   teardown: null,
   hooks: [],
   gherkin: {
-    features: "./features/web/login.feature", // ou './features/**/*.feature' se preferir glob nas features
-    steps: "./step_definitions/web/login_steps.js",
+    features: [
+      "./features/web/login.feature",
+      "./features/web/carrinho.feature",
+    ],
+    steps: [
+      "./step_definitions/web/login_steps.js",
+      "./step_definitions/web/carrinho_steps.js",
+    ],
   },
   name: "qa-starter-portfolio",
 };
