@@ -33,7 +33,7 @@ O objetivo do projeto é demonstrar a aplicação prática do ciclo de vida de t
 *   `docs/gestao-de-testes/`: Evidências e documentação do Jira e Qase (rastreabilidade).
 *   `.github/workflows/`: Configuração do pipeline de Integração Contínua (CI).
 
-## ⚙️ Como executar os testes localmente
+## ⚙️ Pré-requisitos e Como Executar
 
 1. Clone o repositório e instale as dependências:
    ```bash
@@ -46,6 +46,10 @@ O objetivo do projeto é demonstrar a aplicação prática do ciclo de vida de t
 3. Execute a suíte completa de testes:
    ```
    npx codeceptjs run --steps
+
+ (Dica: Para ver o passo a passo detalhado de cada cenário no terminal, adicione a flag --steps ao final do comando).  
+
+---
 
 ## 📊 Status do Pipeline
 
