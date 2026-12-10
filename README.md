@@ -4,6 +4,12 @@ Este repositório contém a automação de testes do meu portfólio de Quality A
 
 O objetivo do projeto é demonstrar a aplicação prática do ciclo de vida de testes, desde a documentação e gestão até a automação Web (E2E) e de API.
 
+---
+
+<img width="1902" height="1044" alt="Teste-1" src="https://github.com/user-attachments/assets/6136c297-f549-4dc0-89a5-763b5799df81" />
+
+---
+
 ## 🚀 Tecnologias e Ferramentas Utilizadas
 
 *   **Automação:** JavaScript, CodeceptJS, Playwright
